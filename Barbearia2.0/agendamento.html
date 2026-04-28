@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Hair & Beard | Agendamento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="booking-card">
+  <div class="hero-section">
+    <a href="index.html" class="back-home-btn">
+      <i class="fas fa-arrow-left"></i> Voltar
+    </a>
+    <button class="theme-toggle-btn" id="themeToggleBtn">
+      <i class="fas fa-moon"></i>
+    </button>
+    <h1><i class="fas fa-cut"></i> Hair & Beard</h1>
+    <div class="subhead">Timeless Elegance</div>
+    <div class="tagline">"Where style meets sophistication"</div>
+  </div>
+
+  <div class="form-container">
+    <form id="bookingForm">
+      <div class="form-grid">
+        <div class="input-group">
+          <label><i class="fas fa-user"></i> Nome completo</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" autocomplete="name">
+        </div>
+
+        <div class="input-group">
+          <label><i class="fas fa-envelope"></i> Email</label>
+          <input type="email" id="email" placeholder="seu@email.com" autocomplete="email">
+        </div>
+
+        <div class="input-group">
+          <label><i class="fas fa-phone-alt"></i> Telefone</label>
+          <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+        </div>
+
+        <div class="input-group">
+          <label><i class="fas fa-scissors"></i> Serviço</label>
+          <select id="servico">
+            <option value="" disabled selected>Selecione um serviço ▼</option>
+            <option value="Corte Clássico">✂️ Corte Clássico - R$45</option>
+            <option value="Barba Premium">🧔 Barba Premium - R$35</option>
+            <option value="Combo Completo (Cabelo + Barba)">✨ Combo Completo - R$70</option>
+            <option value="Degradê Moderno">💈 Degradê Moderno - R$50</option>
+            <option value="Hidratação + Corte">💧 Hidratação + Corte - R$65</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label><i class="fas fa-calendar-alt"></i> Data</label>
+          <input type="date" id="data">
+        </div>
+
+        <div class="input-group">
+          <label><i class="fas fa-clock"></i> Hora</label>
+          <select id="hora">
+            <option value="" disabled selected>Selecione um horário ▼</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+            <option value="18:00">18:00</option>
+            <option value="19:00">19:00</option>
+          </select>
+          <div class="time-hint"><i class="fas fa-info-circle"></i> Horários comerciais • duração aproximada 45min</div>
+        </div>
+      </div>
+      
+      <div class="elegant-divider">
+        <div class="line"></div>
+        <span><i class="fas fa-feather-alt"></i> experiência refinada</span>
+        <div class="line"></div>
+      </div>
+
+      <button type="submit" class="btn-book" id="submitBtn">
+        <span>AGENDAR</span> <i class="fas fa-arrow-right"></i>
+      </button>
+    </form>
+  </div>
+  <footer class="booking-footer">
+    <i class="fas fa-gem"></i> Cortes impecáveis • Atendimento personalizado • Ambiente premium
+  </footer>
+</div>
+
+<div id="toastMsg" class="toast-message">
+  <i class="fas fa-check-circle"></i> <span id="toastText">Agendamento realizado!</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
